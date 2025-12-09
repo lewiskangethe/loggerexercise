@@ -1,0 +1,5 @@
+2025-12-01 11:42:40 DEBUG App:15 - This is debug : ☕
+2025-12-01 11:42:40 INFO  App:18 - This is info : ☕
+2025-12-01 11:42:40 WARN  App:20 - This is warn : ☕
+2025-12-01 11:42:40 ERROR App:21 - This is error : ☕
+2025-12-01 11:42:40 FATAL App:22 - This is fatal : ☕
